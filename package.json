@@ -1,11 +1,12 @@
 {
   "name": "aerial",
   "version": "1.2.1",
-  "videoJSONVersion": "1.15.0",
+  "videoJSONVersion": "1.16.0",
   "description": "Apple TV screen saver for Windows",
   "main": "app.js",
   "scripts": {
     "start": "electron .",
+    "test": "node --test tests/video-url.test.js",
     "dist": "electron-builder",
     "build": "electron-builder build"
   },

@@ -14,6 +14,7 @@ const {
 } = require('electron');
 const {exec} = require('child_process');
 const videos = require("./videos.json");
+const videoUrl = require("./video-url");
 const Store = require('electron-store');
 const store = new Store();
 const request = require('request');
@@ -858,7 +859,7 @@ function downloadVideos() {
             });
             //console.log(allowedVideos[i]);
             //console.log(`Downloading ${videos[index].name}`);
-            downloadFile(videos[index].src[store.get('videoFileType')], `${cachePath}/temp/${allowedVideos[i]}.mov`, () => {
+            downloadFile(videoUrl(videos[index].src, store.get('videoFileType')), `${cachePath}/temp/${allowedVideos[i]}.mov`, () => {
                 fs.copyFileSync(`${cachePath}/temp/${allowedVideos[i]}.mov`, `${cachePath}/${allowedVideos[i]}.mov`);
                 fs.unlink(`${cachePath}/temp/${allowedVideos[i]}.mov`, (err) => {
                 });

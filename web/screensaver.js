@@ -84,13 +84,15 @@ function prepVideo(videoContainer, callback) {
             });
             videoInfo = videos[index];
             downloadedVideos = electron.store.get("downloadedVideos");
-            videoSRC = videoInfo.src[electron.store.get('videoFileType')];
+            videoSRC = electron.videoUrl(videoInfo.src, electron.store.get('videoFileType'));
             if (downloadedVideos.includes(videoInfo.id)) {
                 videoSRC = `${electron.store.get('cachePath')}/${videoInfo.id}.mov`;
             }
         }
         //load video in video player
         containers[videoContainer].videoId = id;
+        // Recent Apple aerials can include an audio track. Keep custom videos unchanged.
+        containers[videoContainer].muted = id[0] !== "_";
         containers[videoContainer].src = videoSRC;
         containers[videoContainer].playbackRate = Number(electron.store.get('playbackSpeed'));
         containers[videoContainer].pause();
