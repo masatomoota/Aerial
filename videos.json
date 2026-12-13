@@ -1717,5 +1717,563 @@
       "H2651080p": "https://sylvan.apple.com/Aerials/2x/Videos/Y011_C008_SDR_2K_HEVC.mov",
       "H2654k": "https://sylvan.apple.com/Aerials/2x/Videos/Y011_C008_SDR_4K_HEVC.mov"
     }
+  },
+  {
+    "id": "F390FE3B-FA61-483D-BADC-2447F89951BA",
+    "accessibilityLabel": "California Wildflowers",
+    "name": "California Wildflowers (W014_C018_F01)",
+    "pointsOfInterest": {
+      "0": "California Wildflowers"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W014_C018_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "4A3590EC-FF30-41E7-85FE-210FF6112917",
+    "accessibilityLabel": "California State Route 58, Carrizo Plain, California",
+    "name": "California State Route 58, Carrizo Plain, California",
+    "pointsOfInterest": {
+      "0": "California State Route 58, Carrizo Plain, California"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_2K_AVC_cut2.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_2K_HEVC_cut2.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C010_F01_4K_HEVC_cut2.mov"
+    }
+  },
+  {
+    "id": "473C2FDC-0B75-497A-B1FE-AA1863C9C885",
+    "accessibilityLabel": "California Wildflowers",
+    "name": "California Wildflowers (W015_C006_F01)",
+    "pointsOfInterest": {
+      "0": "California Wildflowers"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/W015_C006_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "AA5E82B9-289A-480C-A14B-242989107275",
+    "accessibilityLabel": "Del Norte Coast Redwoods State Park, California",
+    "name": "Del Norte Coast Redwoods State Park, California",
+    "pointsOfInterest": {
+      "0": "Del Norte Coast Redwoods State Park, California"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R010_C003_F02_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "97447D85-960C-4B2A-A101-048284D95853",
+    "accessibilityLabel": "Redwoods",
+    "name": "Redwoods",
+    "pointsOfInterest": {
+      "0": "Redwoods"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R013_C039_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "8A57476A-E177-4AAD-B317-643F681584E1",
+    "accessibilityLabel": "China Beach, Curry County, Oregon",
+    "name": "China Beach, Curry County, Oregon",
+    "pointsOfInterest": {
+      "0": "China Beach, Curry County, Oregon"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R006_C013_S05_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "15A8BC97-45AC-45DC-9AF9-313808C578BC",
+    "accessibilityLabel": "Secret Beach, Brookings, Oregon",
+    "name": "Secret Beach, Brookings, Oregon",
+    "pointsOfInterest": {
+      "0": "Secret Beach, Brookings, Oregon"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/R004_C012_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "AB7FC3C3-8853-45CD-AB6E-89F0985C2922",
+    "accessibilityLabel": "Monument Valley, Utah",
+    "name": "Monument Valley, Utah (M012_C065_S04)",
+    "pointsOfInterest": {
+      "0": "Monument Valley, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C065_S04_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "47BC0599-72E7-43C4-8BE1-CBCE2432E2A5",
+    "accessibilityLabel": "Coal Mine Canyon, Arizona",
+    "name": "Coal Mine Canyon, Arizona",
+    "pointsOfInterest": {
+      "0": "Coal Mine Canyon, Arizona"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M013_C012_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "7530C83C-8F7B-42C6-BB71-5FA2ED070BEC",
+    "accessibilityLabel": "Cathedral Canyon, Lake Powell, Utah",
+    "name": "Cathedral Canyon, Lake Powell, Utah",
+    "pointsOfInterest": {
+      "0": "Cathedral Canyon, Lake Powell, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C005_F02_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "100858D2-FE01-4B70-8E2D-3FCF20AFE6B5",
+    "accessibilityLabel": "Monument Valley, Utah",
+    "name": "Monument Valley, Utah (M007_C007_F01)",
+    "pointsOfInterest": {
+      "0": "Monument Valley, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M007_C007_F02_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "1A17ED86-9E0D-4DF2-8CF3-5AB5DB67A348",
+    "accessibilityLabel": "Factory Butte, Wayne County, Utah",
+    "name": "Factory Butte, Wayne County, Utah",
+    "pointsOfInterest": {
+      "0": "Factory Butte, Wayne County, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M012_C023_S04_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "D759828B-4BAB-456B-AD75-225BA238F925",
+    "accessibilityLabel": "Twilight, Forbidding, and Cascade Canyon, Lake Powell, Utah",
+    "name": "Twilight, Forbidding, and Cascade Canyon, Lake Powell, Utah",
+    "pointsOfInterest": {
+      "0": "Twilight, Forbidding, and Cascade Canyon, Lake Powell, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M010_C009_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "A168628E-11EE-4456-AD66-E7E3E47D1B21",
+    "accessibilityLabel": "Olympia Bar, Lake Powell, Utah",
+    "name": "Olympia Bar, Lake Powell, Utah",
+    "pointsOfInterest": {
+      "0": "Olympia Bar, Lake Powell, Utah"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/M005_C017_F01_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "5929F26F-992D-4729-AFCC-BCDF23D15C32",
+    "accessibilityLabel": "Ghansali from Above",
+    "name": "Ghansali from Above",
+    "pointsOfInterest": {
+      "0": "Ghansali from Above"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0010_flamecomp_v0007.00735687_edit__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "73120738-3D8D-47E7-B6E9-8AAC4D352577",
+    "accessibilityLabel": "Through Himalayas",
+    "name": "Through Himalayas",
+    "pointsOfInterest": {
+      "0": "Through Himalayas"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0020_flamecomp_v0003.00776567__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "9C77AC8C-B23D-4ED9-ABD5-73D3CAD38317",
+    "accessibilityLabel": "Tea Gardens from Above",
+    "name": "Tea Gardens from Above",
+    "pointsOfInterest": {
+      "0": "Tea Gardens from Above"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0040_flamecomp_v0006.00789786__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "B13D40FC-C033-436D-A197-185900EC3552",
+    "accessibilityLabel": "Goa Beaches",
+    "name": "Goa Beaches",
+    "pointsOfInterest": {
+      "0": "Goa Beaches"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0060_flamecomp_v0003.00815886__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "20633C28-FF90-4C54-B828-BB7F1669F7B4",
+    "accessibilityLabel": "Reservoir Day",
+    "name": "Reservoir Day",
+    "pointsOfInterest": {
+      "0": "Reservoir Day"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0070_flamecomp_v0008.00289423__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "8A51AAE4-6ED6-432B-A222-4081D1F29D24",
+    "accessibilityLabel": "Goa Coast",
+    "name": "Goa Coast",
+    "pointsOfInterest": {
+      "0": "Goa Coast"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0080_flamecomp_v0004.00853686__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "0FA98CA1-0005-4C98-8DCF-8BE7A6B159CE",
+    "accessibilityLabel": "Himalayas Day",
+    "name": "Himalayas Day",
+    "pointsOfInterest": {
+      "0": "Himalayas Day"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0090_flamecomp_v0007.00872132__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "4E9FE515-65B1-4677-B1A0-CAB75BDA1480",
+    "accessibilityLabel": "Tea Gardens Day",
+    "name": "Tea Gardens Day",
+    "pointsOfInterest": {
+      "0": "Tea Gardens Day"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0100_flamecomp_v0002.00880232__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "B6461ECC-44F5-4BC9-877F-484A605D0D10",
+    "accessibilityLabel": "The Ganges",
+    "name": "The Ganges",
+    "pointsOfInterest": {
+      "0": "The Ganges"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0110_flamecomp_v0002.00896432__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "A63179A7-BC32-4307-89F0-112694889A03",
+    "accessibilityLabel": "Himalayan Peaks",
+    "name": "Himalayan Peaks",
+    "pointsOfInterest": {
+      "0": "Himalayan Peaks"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0120_flamecomp_v0011.00400416__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "A92E4A3F-9BFC-4772-B3A7-025B54AB1D3D",
+    "accessibilityLabel": "Tea Gardens Mist",
+    "name": "Tea Gardens Mist",
+    "pointsOfInterest": {
+      "0": "Tea Gardens Mist"
+    },
+    "type": "landscape",
+    "src": {
+      "H2641080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__SDR_2K_AVC.mov",
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__SDR_2K_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/ann0130_flamecomp_v0002.00193199__SDR_4K_HEVC.mov"
+    }
+  },
+  {
+    "id": "22557860-15C9-4FAB-BD3E-766D8B5510B2",
+    "accessibilityLabel": "Peru’s Ancient Terraces",
+    "name": "Peru’s Ancient Terraces",
+    "pointsOfInterest": {
+      "0": "Peru’s Ancient Terraces"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Agriculture_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Agriculture_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "1959E875-A57A-4249-BDD1-A05A9E86754A",
+    "accessibilityLabel": "Peru’s Ancient Granaries",
+    "name": "Peru’s Ancient Granaries",
+    "pointsOfInterest": {
+      "0": "Peru’s Ancient Granaries"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AncientGranaries_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AncientGranaries_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "AA3E5180-9092-428C-813E-BDCB1DA5A1BF",
+    "accessibilityLabel": "Andes Dawn",
+    "name": "Andes Dawn",
+    "pointsOfInterest": {
+      "0": "Andes Dawn"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesDawn_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesDawn_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "6AA5FB67-C3EB-4791-AADF-E7BCEED35377",
+    "accessibilityLabel": "Andes Mountains",
+    "name": "Andes Mountains",
+    "pointsOfInterest": {
+      "0": "Andes Mountains"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesMountains_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_AndesMountains_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "F7277D8B-D1CA-4B5D-9C9D-B22680C76CAD",
+    "accessibilityLabel": "Peru’s Cahuachi",
+    "name": "Peru’s Cahuachi",
+    "pointsOfInterest": {
+      "0": "Peru’s Cahuachi"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Cahuachi_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Cahuachi_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "A2D4CD07-E3EF-4EEA-9D85-C053A513BC8C",
+    "accessibilityLabel": "Peru Farmland",
+    "name": "Peru Farmland",
+    "pointsOfInterest": {
+      "0": "Peru Farmland"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Farmland_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_Farmland_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "B4EEF19B-2C13-4EAD-AA78-5580D8651CCF",
+    "accessibilityLabel": "Peru Mountain Sanctuary",
+    "name": "Peru Mountain Sanctuary",
+    "pointsOfInterest": {
+      "0": "Peru Mountain Sanctuary"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_MountainSanctuary_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_MountainSanctuary_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "8FBC02F3-49C9-4288-A6FD-CA13DDAAB79F",
+    "accessibilityLabel": "Nazca Astronaut Geoglyph",
+    "name": "Nazca Astronaut Geoglyph",
+    "pointsOfInterest": {
+      "0": "Nazca Astronaut Geoglyph"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaAstronautGeoglyph_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "1752F319-A6EA-442C-A5E7-38BF5ABFD737",
+    "accessibilityLabel": "Peru’s Nazca Lines",
+    "name": "Peru’s Nazca Lines",
+    "pointsOfInterest": {
+      "0": "Peru’s Nazca Lines"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaLines_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaLines_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "1ACA183D-B66E-4907-BDF7-04437B228643",
+    "accessibilityLabel": "Nazca Parrot Geoglyph",
+    "name": "Nazca Parrot Geoglyph",
+    "pointsOfInterest": {
+      "0": "Nazca Parrot Geoglyph"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaParrotGeoglyph_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_NazcaParrotGeoglyph_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "B727E7BB-3892-45D8-A8CF-BAEEFEF8277B",
+    "accessibilityLabel": "Peru’s Rainbow Mountain",
+    "name": "Peru’s Rainbow Mountain",
+    "pointsOfInterest": {
+      "0": "Peru’s Rainbow Mountain"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RainbowMountain_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RainbowMountain_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "0C979A11-1C9E-46B2-AE03-EBAE3509FE47",
+    "accessibilityLabel": "Peru’s Red Valley",
+    "name": "Peru’s Red Valley",
+    "pointsOfInterest": {
+      "0": "Peru’s Red Valley"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RedValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RedValley_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "101FB6B4-D021-4634-BAA3-FD975184C687",
+    "accessibilityLabel": "Peru River Valley",
+    "name": "Peru River Valley",
+    "pointsOfInterest": {
+      "0": "Peru River Valley"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RiverValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_RiverValley_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "C22ECD94-01A1-4F46-A32E-5663C3761746",
+    "accessibilityLabel": "Peru’s Sacred Valley",
+    "name": "Peru’s Sacred Valley",
+    "pointsOfInterest": {
+      "0": "Peru’s Sacred Valley"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SacredValley_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SacredValley_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "A687C35B-11D7-4DF6-8472-1CDA9A9E0BF6",
+    "accessibilityLabel": "Peru’s Salt Terraces",
+    "name": "Peru’s Salt Terraces",
+    "pointsOfInterest": {
+      "0": "Peru’s Salt Terraces"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SaltTerraces_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_SaltTerraces_SDR_UHD_3840x2160_HEVC.mov"
+    }
+  },
+  {
+    "id": "518512CF-F850-4C41-8058-EDDFCF972821",
+    "accessibilityLabel": "Peru’s Tres Cañones Reserve",
+    "name": "Peru’s Tres Cañones Reserve",
+    "pointsOfInterest": {
+      "0": "Peru’s Tres Cañones Reserve"
+    },
+    "type": "landscape",
+    "src": {
+      "H2651080p": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_HD_1920x1080_HEVC.mov",
+      "H2654k": "https://sylvan.apple.com/itunes-assets/Aerials116/v4/e6/1a/ca/e61acac6-1c10-41a6-b796-7dc03fbc4517/Peru_TresCanonesReserve_SDR_UHD_3840x2160_HEVC.mov"
+    }
   }
 ]

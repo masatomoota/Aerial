@@ -36,6 +36,7 @@ contextBridge.exposeInMainWorld("electron", {
             }
         },
         videos: require("./videos.json"),
+        videoUrl: require("./video-url"),
         fontListUniversal: require('font-list-universal'),
     }
 )

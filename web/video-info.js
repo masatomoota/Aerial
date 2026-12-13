@@ -27,8 +27,7 @@ function renderVideos() {
                 <h3>${videos[i].name}</h3>
                 <div class="w3-cell-row"></div>
                     <div class="w3-container w3-cell">
-                        <!--<video src="${videos[i].src.H2641080p}" width="30%"></video>-->
-                        <button onclick="displayVideoModal('${videos[i].src.H2641080p}')">Show Video</button>
+                        <button onclick="displayVideoModal('${electron.videoUrl(videos[i].src, "H2641080p")}')">Show Video</button>
                     </div>
                     <div class="w3-container w3-cell">
                         ID: <span style="color: #9e9e9e">${videos[i].id}</span>

@@ -51,3 +51,11 @@ If your request is not fork-specific, consider opening an issue in the upstream 
 This fork is distributed under the same MIT license as upstream.
 
 Copyright notice and MIT terms from upstream are preserved in [LICENSE](./LICENSE).
+
+
+## Additional Apple TV aerials
+
+The bundled catalogue adds 25 US and India clips and 16 Peru clips from Apple's
+TVIdleScreen feeds (2026-12-13). Select them in video settings on existing installs.
+Peru requires HEVC playback and uses 1080p HEVC even at the H.264 setting.
+Video files are fetched directly from Apple.
